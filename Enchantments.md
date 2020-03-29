@@ -1,11 +1,10 @@
-
-static Enchantment	ARROW_DAMAGE	
+ARROW_DAMAGE -
 Provides extra damage when shooting arrows from bows
 
-static Enchantment	ARROW_FIRE	
-Sets entities on fire when hit by arrows shot from a bow
+ARROW_FIRE -	
+Sets entities on fire, when hit by arrows, shot from a bow
 
-static Enchantment	ARROW_INFINITE	
+ARROW_INFINITE -
 Provides infinite arrows when shooting a bow
 
 static Enchantment	ARROW_KNOCKBACK	
